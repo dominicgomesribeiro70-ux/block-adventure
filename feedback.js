@@ -8,7 +8,7 @@
     desempenho:'Problemas de desempenho', geral:'Sugestões gerais'
   };
   const $ = id => document.getElementById(id);
-  window.BA_GAME_VERSION=window.BA_GAME_VERSION||'Block Adventure · build PWA v35';
+  window.BA_GAME_VERSION=window.BA_GAME_VERSION||'Block Adventure · build PWA v36';
   let returnToPause = false, returnPaused = false, sending = false;
   function sessionKey(){try{let id=sessionStorage.getItem('ba_feedback_session');if(!id){id=crypto.randomUUID();sessionStorage.setItem('ba_feedback_session',id);}return id;}catch{return crypto.randomUUID();}}
   function status(text, kind='info') { const e=$('feedbackStatus'); if(e){e.textContent=text;e.dataset.kind=kind;} }
