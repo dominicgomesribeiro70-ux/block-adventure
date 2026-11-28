@@ -1,4 +1,4 @@
-const CACHE_NAME = 'block-adventure-pwa-v32';
+const CACHE_NAME = 'block-adventure-pwa-v33';
 const CORE_FILES = [
   './',
   './index.html',
