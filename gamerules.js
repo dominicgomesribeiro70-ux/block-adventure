@@ -1,0 +1,4 @@
+export const DEFAULT_GAMERULES={keepInventory:false,doMobSpawning:true,doDaylightCycle:true,naturalRegeneration:true,mobGriefing:true,doTileDrops:true,doEntityDrops:true,immediateRespawn:false,showCoordinates:false};
+export const GAMERULE_LABELS={keepInventory:'Manter inventário ao morrer',doMobSpawning:'Surgimento de criaturas',doDaylightCycle:'Ciclo de dia e noite',naturalRegeneration:'Regeneração natural',mobGriefing:'Criaturas alteram blocos',doTileDrops:'Drops ao quebrar blocos',doEntityDrops:'Drops de criaturas',immediateRespawn:'Ressurgimento imediato',showCoordinates:'Mostrar coordenadas'};
+export function normalizeGamerules(value={}){return Object.fromEntries(Object.entries(DEFAULT_GAMERULES).map(([id,fallback])=>[id,typeof value[id]==='boolean'?value[id]:fallback]))}
+export function applyGamerule(world,id,value){if(!Object.hasOwn(DEFAULT_GAMERULES,id))return false;world.gamerules=normalizeGamerules(world.gamerules);world.gamerules[id]=!!value;return true}
