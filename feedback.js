@@ -8,7 +8,7 @@
     desempenho:'Problemas de desempenho', geral:'Sugestões gerais'
   };
   const $ = id => document.getElementById(id);
-  window.BA_GAME_VERSION=window.BA_GAME_VERSION||'Block Adventure · build PWA v34';
+  window.BA_GAME_VERSION=window.BA_GAME_VERSION||'Block Adventure · build PWA v35';
   let returnToPause = false, returnPaused = false, sending = false;
   function sessionKey(){try{let id=sessionStorage.getItem('ba_feedback_session');if(!id){id=crypto.randomUUID();sessionStorage.setItem('ba_feedback_session',id);}return id;}catch{return crypto.randomUUID();}}
   function status(text, kind='info') { const e=$('feedbackStatus'); if(e){e.textContent=text;e.dataset.kind=kind;} }
@@ -46,7 +46,7 @@
       let data={};try{data=await res.json()}catch{}
       if(!res.ok||data.ok!==true)throw new Error(data.error||'send_failed');
       msg.value='';name.value='';emailField.value='';$('feedbackLength').textContent='0';status('Sugestão enviada com sucesso! Obrigado por ajudar a melhorar o jogo.','success');
-    }catch(err){status(err?.message==='server_not_configured'?'O envio por e-mail ainda não foi configurado no servidor. Sua sugestão não foi enviada.':'Não foi possível enviar sua sugestão. Tente novamente.','error');}
+    }catch(err){status('A sugestão não foi enviada.','error');}
     finally{clearTimeout(timeout);setBusy(false);}
   }
   window.BA_FEEDBACK={open,close,submit,categories:CATEGORIES};
