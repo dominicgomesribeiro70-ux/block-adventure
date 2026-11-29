@@ -1,9 +1,9 @@
-const CACHE_NAME = 'block-adventure-pwa-v40';
+const CACHE_NAME = 'block-adventure-pwa-v41';
 const CORE_FILES = [
   './',
   './index.html',
   './style.css?v=39-voxel-ui',
-  './main.bundle.js?v=40-combat-textures',
+  './main.bundle.js?v=41-mob-health',
   './account.js',
   './lan.js',
   './feedback.js',
