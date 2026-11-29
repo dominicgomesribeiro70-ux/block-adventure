@@ -1,8 +1,8 @@
-const CACHE_NAME = 'block-adventure-pwa-v38';
+const CACHE_NAME = 'block-adventure-pwa-v39';
 const CORE_FILES = [
   './',
   './index.html',
-  './style.css',
+  './style.css?v=39-voxel-ui',
   './main.bundle.js',
   './account.js',
   './lan.js',
