@@ -942,7 +942,7 @@ return {RECIPES, matchRecipe, consumeRecipe, recipeAvailable};
 const M_enemies=(()=>{
 const {IMPLEMENTED_DIMENSION_MOBS}=M_dimensions;
 const MOB_STATS={
- piglin:{hp:44,speed:3.4,damage:8},piglin_brute:{hp:70,speed:3.8,damage:15},zombified_piglin:{hp:50,speed:3.2,damage:10},hoglin:{hp:58,speed:3.8,damage:13},magma_cube:{hp:38,speed:2.8,damage:8},strider:{hp:40,speed:1.6,damage:0},blaze:{hp:42,speed:3.1,damage:8,ranged:true},ghast:{hp:60,speed:2.1,damage:12,ranged:true,flying:true},wither_skeleton:{hp:55,speed:3.5,damage:12},zombie:{hp:40,speed:2.6,damage:6},enderman:{hp:80,speed:4.2,damage:14},shulker:{hp:60,speed:0,damage:10,ranged:true},ender_dragon:{hp:300,speed:3,damage:18,boss:true},
+ piglin:{hp:44,speed:3.4,damage:8},piglin_brute:{hp:70,speed:3.8,damage:15},zombified_piglin:{hp:50,speed:3.2,damage:10},hoglin:{hp:58,speed:3.8,damage:13},magma_cube:{hp:38,speed:2.8,damage:8},strider:{hp:40,speed:1.6,damage:0},blaze:{hp:42,speed:3.1,damage:8,ranged:true},ghast:{hp:60,speed:2.1,damage:12,ranged:true,flying:true},wither_skeleton:{hp:55,speed:3.5,damage:12},zombie:{hp:40,speed:2.6,damage:6},enderman:{hp:80,speed:4.2,damage:14},shulker:{hp:60,speed:0,damage:10,ranged:true},ender_dragon:{hp:200,speed:3,damage:18,boss:true},
  slime:{hp:32,speed:3.2,damage:5},
  'night-stalker':{hp:46,speed:3.7,damage:9},
  creeper:{hp:36,speed:2.8,damage:0},
